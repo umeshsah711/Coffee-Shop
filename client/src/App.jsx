@@ -141,7 +141,7 @@ export default function App() {
             </main>
             <footer>
                 © {new Date().getFullYear()} {cfg.shopName} · Kathmandu, Nepal ·{" "}
-                <Link to="/owner">Owner login</Link>
+                {/* <Link to="/owner">Owner login</Link> */}
             </footer>
         </div>
     );
