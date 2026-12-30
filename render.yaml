@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: umesh-coffee-house-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGO_URI
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: OWNER_USERNAME
+        value: owner
+      - key: OWNER_PASSWORD
+        sync: false
+      - key: SHOP_NAME
+        value: Umesh Coffee House
+      - key: CURRENCY
+        value: NPR
+      - key: CLIENT_ORIGIN
+        sync: false
+      - key: PUBLIC_BASE_URL
+        sync: false

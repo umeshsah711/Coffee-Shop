@@ -27,3 +27,7 @@ WhatsApp automatic alerts require Meta WhatsApp Business Cloud API credentials (
 Backend QR endpoint: `/api/qr`. Set `PUBLIC_BASE_URL` to the deployed public HTTPS frontend URL before printing the QR. A localhost QR is not usable by customers outside your network. Set `CLIENT_ORIGIN` to your deployed frontend URL on the backend.
 
 Orders, menu items and expenses are stored in MongoDB. Estimated profit is recorded revenue minus entered expenses, not full inventory accounting. Back up the database and test before live business use.
+
+
+## Deploy with MongoDB Atlas
+See [DEPLOYMENT-ATLAS.md](./DEPLOYMENT-ATLAS.md) for the complete Atlas + Render backend + Vercel frontend setup. The backend already connects through `MONGO_URI`; set that environment variable in Render rather than committing a real `.env` file.
