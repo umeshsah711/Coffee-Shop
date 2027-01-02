@@ -162,7 +162,7 @@ export default function App() {
                     <div className="footer-column"><h3>Visit us</h3><p><MapPin size={16} /> Balkumari, Nepal</p><p><Phone size={16} /> +977 9801001010</p></div>
                     <div className="footer-column"><h3>Our services</h3><p><Coffee size={16} /> Freshly brewed coffee & tea</p><p><ShoppingBag size={16} /> Easy online ordering</p><p><Leaf size={16} /> Made fresh with care</p></div>
                 </div>
-                <div className="footer-bottom">© {new Date().getFullYear()} {cfg.shopName}. All rights reserved.<span>Made for coffee moments.</span></div>
+                <div className="footer-bottom"><span>© {new Date().getFullYear()} {cfg.shopName}. All rights reserved.</span><Link to="/owner"></Link><span>Made for coffee moments.</span></div>
             </footer>
         </div>
     );
