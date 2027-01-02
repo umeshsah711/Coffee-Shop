@@ -57,7 +57,7 @@ export default function App() {
             <header className="hero">
                 <nav className="topnav"><Link to="/owner">Owner Login</Link></nav>
                 <div className="hero-content">
-                    <div className="brand"><Coffee size={17} /> FRESHLY BREWED · BALKUMARI</div>
+                    <div className="brand"><Coffee size={17} /> FRESHLY BREWED</div>
                     <p className="hero-kicker">A LITTLE MOMENT OF HAPPINESS</p>
                     <h1>{cfg.shopName}</h1>
                     <p className="hero-subtitle">Good coffee, good company, something delicious.</p>
@@ -162,7 +162,7 @@ export default function App() {
                     <div className="footer-column"><h3>Visit us</h3><p><MapPin size={16} /> Balkumari, Nepal</p><p><Phone size={16} /> +977 9801001010</p></div>
                     <div className="footer-column"><h3>Our services</h3><p><Coffee size={16} /> Freshly brewed coffee & tea</p><p><ShoppingBag size={16} /> Easy online ordering</p><p><Leaf size={16} /> Made fresh with care</p></div>
                 </div>
-                <div className="footer-bottom"><span>© {new Date().getFullYear()} {cfg.shopName}. All rights reserved.</span><Link to="/owner">Owner login</Link><span>Made for coffee moments.</span></div>
+                <div className="footer-bottom">© {new Date().getFullYear()} {cfg.shopName}. All rights reserved.<span>Made for coffee moments.</span></div>
             </footer>
         </div>
     );
